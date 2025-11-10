@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estilo&Brilho</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <h2>Estilo & Brilho</h2>
+    <hr>
+    <section>
+        <h3>AGENDAMENTO</h3>
+        <p>Dados do Cliente</p>
+
+        <label>Nome:</label>
+        <input type="text" id="nome">
+
+        <label>Telefone:</label>
+        <input type="text" id="telefone">
+
+        <p>Serviço Desejado</p>
+        <label>Escolha o serviço:</label>
+        <select id="servico">
+            <option value=""></option>
+            <option>Corte</option>
+            <option>Escova</option>
+            <option>Progressiva</option>
+            <option>Tintura</option>
+            <option>Tratamento</option>
+        </select>
+
+        <p>Data e Horário (9h-17h)</p>
+        <input type="date" id="data">
+        <input type="time" id="horario" min="09:00" max="17:00">
+
+        <button onclick="agendar()">Agendar</button>
+    </section>
+
+    <hr>
+
+    <section>
+        <h3>Agendamentos Realizados</h3>
+        <ul id="lista"></ul>
+    </section>
+
+    <script src="interacao.js"></script>
+</body>
+</html>
